@@ -1,0 +1,15 @@
+{
+  "name": "upshift-leadership-tools",
+  "version": "0.1.0",
+  "description": "Free planning tools for leadership teams: turn the 1-Year Plan into owned quarterly priorities and keep it honest each quarter. Compatible with teams that run on EOS®. Not affiliated with or endorsed by EOS Worldwide.",
+  "author": {
+    "name": "Dustin Parham, UpShift HQ"
+  },
+  "keywords": [
+    "planning",
+    "quarterly priorities",
+    "annual planning",
+    "leadership team"
+  ],
+  "homepage": "https://upshifthq.com"
+}

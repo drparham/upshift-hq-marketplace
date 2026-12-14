@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Free planning tools from UpShift HQ for leadership teams and the facilitators who coach them.",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "plugins": [
     {
       "name": "upshift-leadership-tools",
       "source": "./plugins/upshift-leadership-tools",
       "description": "Free planning tools for leadership teams: walk into quarterly and annual sessions prepared, with a clear read on whether your priorities are moving your annual goals. Compatible with teams that run on EOS®. Not affiliated with or endorsed by EOS Worldwide.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "Dustin Parham, UpShift HQ"
       },

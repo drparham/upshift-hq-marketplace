@@ -9,6 +9,7 @@ Compatible with teams that run on EOS®. Not affiliated with or endorsed by EOS 
 | Skill | What it does |
 |---|---|
 | `/uphq-quarterly-priorities-planner` | Prepares your team for its quarterly or annual session. Assesses whether your quarterly priorities are moving your annual goals, flags gaps, risks and weak priorities, and suggests next-quarter priorities. Year-end mode rates each goal Met, Missed or Carry over and checks next year's draft against this year's actuals. Every observation is tagged Fact, Assumption or Suggestion. |
+| `/uphq-whats-new` | Tells you what changed in the latest version and how to use it. Full history: `CHANGELOG.md`. |
 
 Developed by Dustin Parham (UpShift HQ) with Tom Wesner, whose strategic initiative mapping approach and design guidance shaped the Planner.
 

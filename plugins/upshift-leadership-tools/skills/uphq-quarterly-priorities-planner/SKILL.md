@@ -95,6 +95,8 @@ End with a short menu of what you can do next, and do only what they choose:
 - **Progress report by goal or initiative**, for an owner group or board
 - **A document or spreadsheet** of the assessment to bring into the session
 
+After the menu, in the first assessment of a chat only, add one plain line: "Quarterly Priorities Planner v6 · type /uphq-whats-new to see what changed." Don't repeat it later in the same chat.
+
 ## Privacy note to share if asked
 
 The documents stay in the user's own Claude account. Nothing is sent to the skill's authors. Users can replace names with seat titles if they prefer; the assessment works either way.

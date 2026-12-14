@@ -8,17 +8,17 @@ Compatible with teams that run on EOS®. Not affiliated with or endorsed by EOS 
 
 | Skill | What it does |
 |---|---|
-| `/uphq-quarterly-priorities-planner` | Turns your 1-Year Plan into owned, sequenced quarterly priorities with milestones (annual mode), and flags goals at risk with trade-offs to discuss (quarterly mode). |
+| `/uphq-quarterly-priorities-planner` | Prepares your team for its quarterly or annual session. Assesses whether your quarterly priorities are moving your annual goals, flags gaps, risks and weak priorities, and suggests next-quarter priorities. Year-end mode rates each goal Met, Missed or Carry over and checks next year's draft against this year's actuals. Every observation is tagged Fact, Assumption or Suggestion. |
 
-The strategic initiatives layer in the Planner was contributed by Tom Wesner.
+Developed by Dustin Parham (UpShift HQ) with Tom Wesner, whose strategic initiative mapping approach and design guidance shaped the Planner.
 
 ## How to use
 
 Start a new chat in Claude, type `/uphq`, pick a skill, and say what you want help with. For example:
 
-`/uphq-quarterly-priorities-planner help me build next year's quarterly roadmap from our plan`
+`/uphq-quarterly-priorities-planner help us prepare for our quarterly`
 
-Then upload your vision and plan document and your org chart when asked.
+Then upload what you have when asked: your vision and plan document, your current and last quarter's priorities, your org chart, and your scorecard if you have one. Exports from any planning tool or a spreadsheet work.
 
 ## Privacy
 

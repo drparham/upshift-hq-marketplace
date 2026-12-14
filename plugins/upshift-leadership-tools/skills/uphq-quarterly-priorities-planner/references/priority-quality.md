@@ -1,4 +1,4 @@
-# Writing good quarterly priorities
+# Priority quality
 
 ## The tests
 
@@ -9,7 +9,12 @@ A priority is ready when:
 - **It's bigger than a task.** If it can be done in a week or two, it's a to-do, not a priority.
 - **It's smaller than a goal.** If it would take most of the year, break it into a sequence.
 
-When you rewrite a vague priority, keep the user's intent and wording where you can. Show the original next to the rewrite so they can see what changed.
+Also flag:
+- **Redundant**: two priorities that are really the same work, or one that's fully contained in another. Suggest merging.
+- **Low value**: a priority that's well written but moves nothing that matters this year, while a goal at risk has no priority behind it. Ask whether it earns a place this quarter.
+- **Department-first**: a priority that solves one department's immediate need while a company goal goes unaddressed.
+
+When you rewrite a priority, keep the user's intent and wording where you can. Show the original next to the rewrite so they can see what changed. Only report priorities that need work.
 
 ## Company vs. personal
 

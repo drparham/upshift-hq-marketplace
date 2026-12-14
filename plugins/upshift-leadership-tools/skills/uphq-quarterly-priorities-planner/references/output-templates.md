@@ -1,64 +1,43 @@
-# Output layouts
+# Assessment layout
 
-Keep output scannable. Tables for the plan, short lines for flags. Use the team's own terms (see SKILL.md).
+One to two pages. Short lines, small tables, no long paragraphs. Use the team's own terms. Tag observations [Fact], [Assumption] or [Suggestion].
 
-## Start with a one-page summary (both modes)
+---
 
-Leadership teams put this on screen, so it comes first and fits on one page:
-- The roadmap grid (annual) or goal status table (quarterly)
-- The top 3 flags or discussion items
-- The 1 or 2 decisions the team most needs to make
+**[Company]: [Quarterly or Annual] Planning Assessment**
+[Session it's preparing for] · [Where they are in their fiscal year] · Based on: [documents used] · Quarters covered: [list, and any missing]
 
-Everything after it is the detail behind it.
+**Bottom line** (2 or 3 sentences)
+The single most important thing the team should know walking in. For example: "You finished 5 of 7 priorities last quarter, but 4 of your 7 annual goals are at risk, and two have nothing planned this quarter."
 
-## Annual mode
+**Annual goals**
 
-**1. Roadmap at a glance**
-
-| # | 1-Year goal | Owner | Q1 | Q2 | Q3 | Q4 | Path |
-|---|---|---|---|---|---|---|---|
-| 1 | Fill two key leadership positions | COO | Hire VP Ops | Hire Controller | | | Solid |
-| 3 | Enter two new markets | CEO | Market selection | GM hired | Market 1 open | Market 2 open | Thin |
-
-"Path" is Solid, Thin, or No path, always followed by a short reason ("Thin: one person in Q3", "No path: month 9 falls in 2028"). Keep Thin for goals where a single slip would break the year. If most goals come out Thin, the label stops helping: rank them and mark only the most fragile ones.
-
-If initiatives are on, add an Initiatives column after the goal.
-
-**2. Flags**: one line each, most important first.
-- Owner and seat flags (empty, doubled-up, overloaded, no clear owner)
-- Thin paths and why
-- Untraced priorities and goals with nothing in the first half
-
-**3. Your drafts, mapped** (if they brought drafts): draft, goal it serves or operational or none, rewrite.
-
-**4. First-quarter priorities in detail**: for each one, the priority, owner, goal it serves (or "operational"), finish line, and milestones.
-
-| Week | Milestone |
-|---|---|
-| 1-2 | ... |
-| ... | ... |
-| 13 | Finish line: ... |
-
-**5. Coverage view**: only if initiatives are on.
-
-**6. Assumptions and open questions**: what you assumed, and what the team should confirm.
-
-## Quarterly mode
-
-**1. Last quarter**: done, not done, rolled over. Call out done-but-didn't-move-the-goal.
-
-**2. Goal status**
-
-| # | 1-Year goal | Status | Why |
+| # | Goal | Status | Why |
 |---|---|---|---|
-| 2 | Launch one new service | At risk | Business case slipped; launch work now stacked in Q4 |
+| 1 | ... | On track / At risk / Off track / Unknown | One line, tagged |
 
-**3. Openings**: what changed that gives a goal a better path.
+In year-end mode, use Met / Missed / Carry over, and add a Result column with what was actually achieved.
 
-**4. Trade-offs**: for each at-risk or off-track goal, the Keep it option and the Move or shrink it option, then the one-line discussion item.
+**Priority-to-goal mapping** (only if you inferred it and the user didn't confirm it): a short table, so the team can correct it. Mark operational and unplaced priorities.
 
-**5. Next quarter's draft priorities**: owner, goal (or operational), finish line, milestones. Mark any that depend on an open trade-off.
+**Next year's draft vs. this year's actuals** (year-end mode, only if they shared a draft): 2 to 4 bullets.
 
-**6. Progress by initiative**: only if initiatives are on.
+**What needs attention** (3 to 6 bullets, most important first)
+Completed work that didn't move its goal; goals with nothing behind them; too much or too little attention; dependency and ownership problems; lead times the year can't absorb; openings. Tag each.
 
-**7. Assumptions and open questions.**
+**Priorities that need work** (only those that do)
+
+| Current | Issue | Suggested rewrite |
+|---|---|---|
+
+**Questions for the team** (3 to 5)
+Each names the evidence and the choice, ready for the issues list.
+
+**Candidate priorities** (only for the biggest gaps)
+Priority · goal it serves · proposed owner, for the team to confirm.
+
+**Coverage by initiative** (only if they use initiatives): a small table of initiatives with the count of goals and priorities, noting any getting nothing or a large share.
+
+**Assumptions**: one line each.
+
+**What I can do next**: draft next quarter's priorities in detail · indicative year roadmap · progress report by goal or initiative · a document or spreadsheet version.

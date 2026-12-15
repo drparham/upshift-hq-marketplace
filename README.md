@@ -1,18 +1,11 @@
-# UpShift HQ Marketplace
+# UpShift HQ Marketplace (archived)
 
-Free Claude plugins from UpShift HQ.
+UpShift HQ Leadership Tools no longer install from this repository. They now come through one connector, with a free one-time email sign-in, and update on their own.
 
-## Install in Claude
+**Connector address:** https://skills.upshifthq.com/mcp
 
-1. Open claude.ai or the Claude desktop app and click **Plugins** in the left sidebar.
-2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
-3. Paste this repository's link and click the **Use** line.
-4. Turn **Sync automatically** on and click **Sync**.
-5. Back on Plugins, open **UpShift HQ Leadership Tools** and click **Add**.
-6. Start a new chat and type `/uphq`.
+In Claude: Settings > Connectors > Add custom connector, paste the address, click Connect, and confirm your email with the six-digit code.
 
-## Plugins
-
-- **upshift-leadership-tools**: planning tools for leadership teams. See `plugins/upshift-leadership-tools/README.md`.
+Setup help and the latest tools: https://upshifthq.com
 
 Compatible with teams that run on EOS®. Not affiliated with or endorsed by EOS Worldwide.

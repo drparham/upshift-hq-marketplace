@@ -2,7 +2,7 @@
   "mcpServers": {
     "upshift-hq": {
       "type": "http",
-      "url": "https://REPLACE-WITH-CONNECTOR-ADDRESS/mcp"
+      "url": "https://skills.upshifthq.com/mcp"
     }
   }
 }
